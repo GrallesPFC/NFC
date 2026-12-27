@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gralles PFC — Certificado Oficial</title>
+  <title>Gralles PFC — Certificat Oficial</title>
   <style>
     :root {
       --bg: #f5f5f5;
@@ -30,7 +30,7 @@
       box-shadow: 0 4px 20px rgba(0,0,0,0.04);
       margin-bottom: 14px;
     }
-    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
     .badge {
       background: #f4f4f5;
       color: var(--black);
@@ -43,8 +43,18 @@
       text-transform: uppercase;
     }
     .serial { font-size: 20px; font-weight: 800; color: var(--black); }
-    h1 { font-size: 28px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 4px; color: var(--black); }
-    .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .brand-header { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .logo-img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 4px;
+      background: #ffffff;
+    }
+    h1 { font-size: 25px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 2px; color: var(--black); }
+    .subtitle { color: var(--muted); font-size: 13.5px; }
     .row {
       display: flex;
       justify-content: space-between;
@@ -79,16 +89,21 @@
   <div class="container">
     <div class="card">
       <div class="top-bar">
-        <span class="badge">Autenticidad Verificada</span>
-        <span class="serial" id="serie">#001</span>
+        <span class="badge">Autenticitat Verificada</span>
+        <span class="serial" id="serie">#0000</span>
       </div>
-      <h1>GRALLES PFC</h1>
-      <p class="subtitle">Instrumento Artesanal · Fibra de Carbono</p>
+      <div class="brand-header">
+        <img src="logo.png" alt="Logo Gralles PFC" class="logo-img" onerror="this.style.display='none'" />
+        <div>
+          <h1>GRALLES PFC</h1>
+          <p class="subtitle">Instrument Artesanal · Fibra de Carboni</p>
+        </div>
+      </div>
 
-      <div class="row"><span>Propietario</span><span id="propietario">Prototipo Maestro PFC</span></div>
-      <div class="row"><span>Acabado</span><span id="acabado">Carbono Mate</span></div>
-      <div class="row"><span>Afinación</span><span>Sol (442 Hz) · Calibrada</span></div>
-      <div class="row"><span>Fecha</span><span id="fecha">Diciembre 2026</span></div>
+      <div class="row"><span>Propietari</span><span id="propietario">Prototip Mestre PFC</span></div>
+      <div class="row"><span>Acabat</span><span id="acabado">Carboni Mat</span></div>
+      <div class="row"><span>Afinació</span><span>Sol (442 Hz) · Calibrada</span></div>
+      <div class="row"><span>Data</span><span id="fecha">Desembre 2026</span></div>
 
       <a class="btn-ig" href="https://instagram.com" target="_blank" rel="noopener">
         Instagram Oficial @grallespfc
@@ -96,25 +111,24 @@
     </div>
 
     <div class="card">
-      <h2>Mantenimiento y Afinación</h2>
+      <h2>Manteniment i Cura</h2>
       <ul>
-        <li><strong>Limpieza exterior:</strong> Usa la gamuza de microfibra incluida. Evita alcohol o disolventes sobre el carbono mate.</li>
-        <li><strong>Secado interior:</strong> Pasa un cordón con trapo o escobillón suave tras tocar para retirar la humedad.</li>
-        <li><strong>Temperatura:</strong> No exponer al sol directo ni dejar dentro del coche en verano (&gt; 55 °C).</li>
-        <li><strong>Templado (442 Hz):</strong> Desliza el <em>tudell</em> 1–2 mm arriba o abajo para ajustar la afinación según el clima.</li>
+        <li><strong>Neteja exterior:</strong> Passa un drap suau i sec o lleugerament humit amb aigua. Evita l'alcohol o dissolvents sobre el carboni mat.</li>
+        <li><strong>Assecat interior:</strong> Passa un cordill amb drap o un escovilló suau després de tocar per retirar la humitat.</li>
+        <li><strong>Temperatura:</strong> No la deixis exposada al sol directe ni dins del cotxe a l'estiu (&gt; 55 °C).</li>
       </ul>
     </div>
 
-    <div class="footer">Gralles PFC · Fabricación Artesanal con Chip NFC</div>
+    <div class="footer">Gralles PFC · Fabricació Artesanal amb Xip NFC</div>
   </div>
 
   <script>
     const grallas = {
-      "001": { propietario: "Prototipo Maestro PFC", acabado: "Carbono Mate", fecha: "Diciembre 2026" },
-      "002": { propietario: "Disponible para registro", acabado: "Carbono Mate", fecha: "2026" }
+      "0000": { propietario: "Prototip Mestre PFC", acabado: "Carboni Mat", fecha: "Desembre 2026" },
+      "0001": { propietario: "Disponible per a registre", acabado: "Carboni Mat", fecha: "2027" }
     };
-    const id = new URLSearchParams(window.location.search).get("id") || "001";
-    const datos = grallas[id] || { propietario: "Unidad Registrada PFC", acabado: "Fibra de Carbono Mate", fecha: "2026" };
+    const id = new URLSearchParams(window.location.search).get("id") || "0000";
+    const datos = grallas[id] || { propietario: "Unitat Registrada PFC", acabado: "Fibra de Carboni Mat", fecha: "2027" };
     document.getElementById("serie").textContent = "#" + id;
     document.getElementById("propietario").textContent = datos.propietario;
     document.getElementById("acabado").textContent = datos.acabado;
