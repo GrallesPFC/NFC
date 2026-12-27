@@ -133,13 +133,24 @@
     li { margin-bottom: 10px; padding-left: 14px; position: relative; }
     li::before { content: "•"; color: var(--black); font-weight: bold; position: absolute; left: 0; }
     li strong { color: var(--black); }
-    .footer {
-      text-align: center;
-      font-size: 11.5px;
-      color: #71717a;
-      margin-top: 10px;
-      line-height: 1.5;
-      padding: 0 8px;
+    .legal-box {
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-left: 4px solid var(--black);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #3f3f46;
+    }
+    .legal-title {
+      color: var(--black);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 800;
     }
   </style>
 </head>
@@ -188,9 +199,9 @@
       </ul>
     </div>
 
-    <div class="footer">
-      <strong>© 2026 Gralles PFC · Disseny original i fabricació artesanal.</strong><br/>
-      Prohibida la seva còpia, reproducció o enginyeria inversa sense autorització expressa.
+    <div class="legal-box">
+      <span class="legal-title">Avís Legal i Propietat Intel·lectual</span>
+      © 2026 <strong>Gralles PFC</strong>. Tots els drets reservats. El disseny industrial, la geometria acústica interna, els acoblaments i la marca comercial són creació original protegida per la Llei de Propietat Intel·lectual (RDL 1/1996). Queda estrictament prohibida la seva còpia total o parcial, l'escaneig 3D, l'enginyeria inversa o la reproducció comercial sense autorització expressa per escrit. Qualsevol infracció serà perseguida legalment.
     </div>
   </div>
 
