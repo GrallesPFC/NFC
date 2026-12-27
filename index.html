@@ -67,38 +67,11 @@
     }
     h1 { font-size: 26px; font-weight: 900; letter-spacing: 0.5px; margin-bottom: 2px; color: var(--black); }
     .subtitle { color: var(--muted); font-size: 13.5px; }
-    .seal-wrapper {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      flex-shrink: 0;
-    }
-    .quality-seal {
+    .logo-clean {
       width: 68px;
       height: 68px;
-      border-radius: 50%;
-      border: 2px solid var(--black);
-      outline: 2px solid var(--black);
-      outline-offset: 2px;
-      padding: 5px;
-      background: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .quality-seal img {
-      width: 100%;
-      height: 100%;
       object-fit: contain;
-      border-radius: 50%;
-    }
-    .seal-caption {
-      font-size: 8.5px;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      margin-top: 6px;
-      color: var(--black);
+      flex-shrink: 0;
     }
     .owner-highlight {
       background: #fafafa;
@@ -176,12 +149,7 @@
           <h1>GRALLES PFC</h1>
           <p class="subtitle">Instrument Artesanal · Fibra de Carboni</p>
         </div>
-        <div class="seal-wrapper">
-          <div class="quality-seal">
-            <img src="63913%20(1).png" alt="Segell de Qualitat Gralles PFC" onerror="this.parentElement.parentElement.style.display='none'" />
-          </div>
-          <span class="seal-caption">Segell de Qualitat</span>
-        </div>
+        <img src="63913%20(1).png" alt="Logo Gralles PFC" class="logo-clean" onerror="this.style.display='none'" />
       </div>
 
       <div class="owner-highlight">
@@ -196,7 +164,7 @@
 
       <div class="row"><span>Número de sèrie</span><span id="serie-row">#0000</span></div>
       <div class="row"><span>Acabat</span><span id="acabado">Carboni Mat</span></div>
-      <div class="row"><span>Afinació</span><span>Sol (442 Hz) · Calibrada</span></div>
+      <div class="row"><span>Afinació</span><span>Sol (440 Hz) · Calibrada</span></div>
       <div class="row"><span>Data</span><span id="fecha">Desembre 2026</span></div>
 
       <a class="btn-ig" href="https://instagram.com" target="_blank" rel="noopener">
