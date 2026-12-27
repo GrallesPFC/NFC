@@ -116,17 +116,38 @@
     .row span:first-child { color: var(--muted); }
     .row span:last-child { font-weight: 600; text-align: right; color: var(--black); }
     .btn-ig {
-      display: block;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
       width: 100%;
-      text-align: center;
       background: var(--black);
       color: #ffffff;
       text-decoration: none;
       font-weight: 700;
       font-size: 15px;
-      padding: 14px;
+      padding: 15px 18px;
       border-radius: 12px;
       margin-top: 18px;
+      box-shadow: 0 4px 12px rgba(9, 9, 11, 0.22);
+      transition: transform 0.12s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+    .btn-ig:hover {
+      background: #27272a;
+    }
+    .btn-ig:active {
+      transform: scale(0.98);
+    }
+    .btn-ig svg {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+    }
+    .btn-ig .arrow {
+      margin-left: auto;
+      font-size: 16px;
+      opacity: 0.85;
     }
     h2 { font-size: 15px; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--black); }
     ul { list-style: none; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
@@ -186,7 +207,13 @@
       <div class="row"><span>Data</span><span id="fecha">Desembre 2026</span></div>
 
       <a class="btn-ig" href="https://instagram.com" target="_blank" rel="noopener">
-        Instagram Oficial @grallespfc
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>Segueix-nos a @grallespfc</span>
+        <span class="arrow">↗</span>
       </a>
     </div>
 
