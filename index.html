@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gralles PFC — Certificado Oficial</title>
+  <style>
+    :root {
+      --bg: #f5f5f5;
+      --card: #ffffff;
+      --border: #e4e4e7;
+      --black: #09090b;
+      --muted: #52525b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--black);
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 40px;
+    }
+    .container { width: 100%; max-width: 440px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--black);
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+      margin-bottom: 14px;
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .badge {
+      background: #f4f4f5;
+      color: var(--black);
+      border: 1px solid #d4d4d8;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .serial { font-size: 20px; font-weight: 800; color: var(--black); }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 4px; color: var(--black); }
+    .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      padding: 11px 0;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .row span:first-child { color: var(--muted); }
+    .row span:last-child { font-weight: 600; text-align: right; color: var(--black); }
+    .btn-ig {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--black);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 18px;
+    }
+    h2 { font-size: 15px; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--black); }
+    ul { list-style: none; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    li { margin-bottom: 10px; padding-left: 14px; position: relative; }
+    li::before { content: "•"; color: var(--black); font-weight: bold; position: absolute; left: 0; }
+    li strong { color: var(--black); }
+    .footer { text-align: center; font-size: 12px; color: #71717a; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="top-bar">
+        <span class="badge">Autenticidad Verificada</span>
+        <span class="serial" id="serie">#001</span>
+      </div>
+      <h1>GRALLES PFC</h1>
+      <p class="subtitle">Instrumento Artesanal · Fibra de Carbono</p>
+
+      <div class="row"><span>Propietario</span><span id="propietario">Prototipo Maestro PFC</span></div>
+      <div class="row"><span>Acabado</span><span id="acabado">Carbono Mate</span></div>
+      <div class="row"><span>Afinación</span><span>Sol (442 Hz) · Calibrada</span></div>
+      <div class="row"><span>Fecha</span><span id="fecha">Diciembre 2026</span></div>
+
+      <a class="btn-ig" href="https://instagram.com" target="_blank" rel="noopener">
+        Instagram Oficial @grallespfc
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Mantenimiento y Afinación</h2>
+      <ul>
+        <li><strong>Limpieza exterior:</strong> Usa la gamuza de microfibra incluida. Evita alcohol o disolventes sobre el carbono mate.</li>
+        <li><strong>Secado interior:</strong> Pasa un cordón con trapo o escobillón suave tras tocar para retirar la humedad.</li>
+        <li><strong>Temperatura:</strong> No exponer al sol directo ni dejar dentro del coche en verano (&gt; 55 °C).</li>
+        <li><strong>Templado (442 Hz):</strong> Desliza el <em>tudell</em> 1–2 mm arriba o abajo para ajustar la afinación según el clima.</li>
+      </ul>
+    </div>
+
+    <div class="footer">Gralles PFC · Fabricación Artesanal con Chip NFC</div>
+  </div>
+
+  <script>
+    const grallas = {
+      "001": { propietario: "Prototipo Maestro PFC", acabado: "Carbono Mate", fecha: "Diciembre 2026" },
+      "002": { propietario: "Disponible para registro", acabado: "Carbono Mate", fecha: "2026" }
+    };
+    const id = new URLSearchParams(window.location.search).get("id") || "001";
+    const datos = grallas[id] || { propietario: "Unidad Registrada PFC", acabado: "Fibra de Carbono Mate", fecha: "2026" };
+    document.getElementById("serie").textContent = "#" + id;
+    document.getElementById("propietario").textContent = datos.propietario;
+    document.getElementById("acabado").textContent = datos.acabado;
+    document.getElementById("fecha").textContent = datos.fecha;
+  </script>
+</body>
+</html>
